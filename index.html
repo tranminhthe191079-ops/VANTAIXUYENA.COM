@@ -457,6 +457,17 @@ footer{
   .vision-grid,.values-grid,.commit-grid,.leader-grid{grid-template-columns:1fr}
   .form-row{grid-template-columns:1fr}
 }
+/* NEWS */
+.news{background:#F4F6F9;padding:96px 40px}
+.news-inner{max-width:1200px;margin:0 auto}
+.news-card{display:grid;grid-template-columns:minmax(0,360px) 1fr;gap:40px;align-items:center;margin-top:40px;background:#fff;border:1px solid var(--light);border-radius:12px;overflow:hidden;text-decoration:none;color:var(--navy);transition:box-shadow .2s}
+.news-card:hover{box-shadow:0 12px 32px rgba(10,29,61,0.12)}
+.news-card img{display:block;width:100%;height:100%;max-height:450px;object-fit:cover;object-position:center top}
+.news-body{padding:32px 40px 32px 0}
+.news-meta{font-size:13px;color:var(--gray);margin-bottom:10px}
+.news-title{font-family:var(--font-cond);font-size:28px;font-weight:800;line-height:1.2;margin-bottom:14px}
+.news-excerpt{font-size:16px;color:var(--gray);line-height:1.75;text-align:justify;margin-bottom:20px}
+@media(max-width:900px){.news{padding:72px 20px}.news-card{grid-template-columns:1fr;gap:0}.news-card img{max-height:320px}.news-body{padding:24px}}
 </style>
 </head>
 <body>
@@ -476,6 +487,7 @@ footer{
     <li><a href="#services">Dịch vụ</a></li>
     <li><a href="#network">Mạng lưới</a></li>
     <li><a href="#registration">Pháp lý</a></li>
+    <li><a href="#news">Tin tức</a></li>
     <li><a href="#contact">Liên hệ</a></li>
   </ul>
   <button class="nav-cta" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Liên hệ ngay</button>
@@ -959,6 +971,25 @@ footer{
         </div>
       </div>
     </div>
+  </div>
+</section>
+
+<!-- NEWS -->
+<section class="news" id="news">
+  <div class="news-inner">
+    <div class="fade-up">
+      <p class="section-label">Tin tức</p>
+      <h2 class="section-title">Hoạt Động<br>Xuyên Á Transport</h2>
+    </div>
+    <a class="news-card fade-up" href="tin-tuc/doi-xe-xuyen-a.html">
+      <img src="tin-tuc/doi-xe-01-anh-bia.jpg" alt="Đội xe Xuyên Á – Nền tảng cho mỗi hành trình">
+      <div class="news-body">
+        <p class="news-meta">30/11/2026 · Năng lực vận tải</p>
+        <h3 class="news-title">Đội xe Xuyên Á – Nền tảng cho mỗi hành trình</h3>
+        <p class="news-excerpt">Xuyên Á Transport trực tiếp khai thác 32 phương tiện gồm xe tải lạnh, xe container và xe tải 20 pallet, đồng thời kết nối nguồn lực từ hệ thống khoảng 600 phương tiện của đối tác chiến lược Hòa Phát Logistics.</p>
+        <span class="btn-primary">Đọc bài →</span>
+      </div>
+    </a>
   </div>
 </section>
 
